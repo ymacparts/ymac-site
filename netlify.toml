@@ -1,0 +1,4 @@
+# Só a pasta site vai ao ar.
+[build]
+  publish = "site"
+  command = ""

@@ -1,0 +1,6 @@
+@font-face{font-family:"Barlow Condensed";font-weight:600;font-display:swap;src:url(letra-barlow-600.woff2)}
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url(letra-barlow-700.woff2)}
+@font-face{font-family:"Inter";font-weight:400;font-display:swap;src:url(letra-inter-400.woff)}
+@font-face{font-family:"Inter";font-weight:500 700;font-display:swap;src:url(letra-inter-600.woff)}
+.card dt::after,.ficha dt::after{content:":"}
+.card .nq{white-space:nowrap}

@@ -1,0 +1,6 @@
+{
+  "name": "ymac-site",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": { "@netlify/blobs": "^10.0.0" }
+}
